@@ -34,6 +34,7 @@ export interface ExperienceItem {
   role: BilingualText;
   organization: string;
   period: string;
+  periodEs?: string;
   description: BilingualText;
   badge?: BilingualText;
 }

@@ -21,7 +21,7 @@ export const profileData: ProfileData = {
     en: "Caracas · on-site, hybrid or remote"
   },
   headline: {
-    es: "Software Engineer | Backend & Full-Stack (TypeScript / Python) | AI Systems",
+    es: "Ingeniero de Software | Backend & Full-Stack (TypeScript / Python) | Sistemas de IA",
     en: "Software Engineer | Backend & Full-Stack (TypeScript / Python) | AI Systems"
   },
   heroPitch: {
@@ -128,20 +128,6 @@ export const impactMetrics: MetricItem[] = [
     },
     highlight: "National Rank",
     sourceUrl: "https://committers.top/venezuela.html"
-  },
-  {
-    id: "wakatime-hours",
-    value: "#19 Nac.",
-    label: {
-      es: "WakaTime Venezuela · 494h+",
-      en: "WakaTime Venezuela · 494h+"
-    },
-    description: {
-      es: "Más de 494 horas registradas de código activo y desarrollo asistido por IA.",
-      en: "Over 494 tracked hours of active programming and AI-assisted software engineering."
-    },
-    highlight: "Verified Coding Time",
-    sourceUrl: "https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b"
   },
   {
     id: "hackathons",
@@ -718,6 +704,7 @@ export const experienceTimeline: ExperienceItem[] = [
     },
     organization: "Zivo — Cliente EE. UU.: Ortega Dry Cleaners",
     period: "Sep 2026 – Present",
+    periodEs: "Sep 2026 – Actualidad",
     description: {
       es: "Arquitectura y despliegue en producción de una plataforma de rastreo de órdenes y notificaciones SMS/WhatsApp: Supabase Edge Functions con TypeScript, PostgreSQL con RLS, tokens criptográficos, webhooks idempotentes y cumplimiento A2P con Twilio.",
       en: "Architected and shipped into production an order-tracking and SMS/WhatsApp notification platform: Supabase Edge Functions in TypeScript, PostgreSQL with RLS, cryptographic tokens, idempotent webhooks, and A2P compliance with Twilio."
@@ -735,6 +722,7 @@ export const experienceTimeline: ExperienceItem[] = [
     },
     organization: "Edge Clean Copilot 1.5B (Hugging Face)",
     period: "Oct 2026 – Present",
+    periodEs: "Oct 2026 – Actualidad",
     description: {
       es: "Fine-tuning QLoRA de Qwen2.5-Coder-1.5B, cuantización GGUF Q4_K_M y validación estática AST para imponer Clean Architecture en inferencia local sobre DGX Spark. Modelo publicado en Hugging Face.",
       en: "QLoRA fine-tuning of Qwen2.5-Coder-1.5B, Q4_K_M GGUF quantization, and AST static validation to enforce Clean Architecture in local inference on DGX Spark. Model published on Hugging Face."

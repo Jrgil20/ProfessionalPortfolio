@@ -83,7 +83,7 @@ export const es: Translations = {
     }
   },
   footer: {
-    role: 'Software Engineer | Backend & Full-Stack | AI Systems',
+    role: 'Ingeniero de Software | Backend & Full-Stack | Sistemas de IA',
     builtWith: 'Construido con React, TypeScript y Tailwind CSS. Desplegado en GitHub Pages.',
     allRightsReserved: 'Todos los derechos reservados.',
     backToTop: 'Volver arriba'

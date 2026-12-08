@@ -34,7 +34,7 @@ const ExperienceSection: React.FC = () => {
                   {item.role[language]}
                 </h3>
                 <span className="text-xs font-mono text-slate-500 whitespace-nowrap">
-                  {item.period}
+                  {language === 'es' && item.periodEs ? item.periodEs : item.period}
                 </span>
               </div>
 

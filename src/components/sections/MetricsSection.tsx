@@ -12,7 +12,7 @@ const MetricsSection: React.FC = () => {
       className="scroll-mt-20 md:scroll-mt-24 py-10 border-y border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/30"
     >
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-y-8 gap-x-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-8 gap-x-6">
           {impactMetrics.map((metric) => {
             const content = (
               <>
