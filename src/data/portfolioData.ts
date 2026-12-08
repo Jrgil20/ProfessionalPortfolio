@@ -34,7 +34,7 @@ export const profileData: ProfileData = {
   },
   photoUrl: "https://avatars.githubusercontent.com/u/131034722?v=4",
   email: "fariasjr223@gmail.com",
-  cvUrl: "https://drive.google.com/file/d/1HtYLMbD1YaPwgFDhmlJ03G-tW5BrpNTZ/view?usp=sharing",
+  cvUrl: "https://docs.google.com/document/d/1VOtDRbTGxaQUJtbw2aaPBhi8RrvP40BUqQlf_g_mJDk/edit?usp=sharing",
   socialLinks: [
     {
       name: "GitHub",
