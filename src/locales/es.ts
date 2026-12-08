@@ -32,7 +32,7 @@ export const es: Translations = {
     skillsTitle: 'Stack Tecnológico & Habilidades',
     skillsSubtitle: 'Backend, datos y sistemas de IA: el stack con el que llevo cosas a producción',
     educationTitle: 'Educación Superior & Becas',
-    educationSubtitle: 'Carga académica 100% completada en diciembre 2026. Tesis en curso',
+    educationSubtitle: 'Formación académica, certificaciones e idiomas',
     certificationsTitle: 'Certificaciones Profesionales & Idiomas',
     languagesTitle: 'Idiomas',
     contactTitle: 'Contacto & Redes',

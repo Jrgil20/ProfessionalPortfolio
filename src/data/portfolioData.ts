@@ -43,12 +43,6 @@ export const profileData: ProfileData = {
       handle: "Jrgil20"
     },
     {
-      name: "GitHub Lab",
-      url: "https://github.com/JesusRgil",
-      icon: "GitBranch",
-      handle: "JesusRgil"
-    },
-    {
       name: "Hugging Face",
       url: "https://huggingface.co/jrgil",
       icon: "ExternalLink",
@@ -77,12 +71,6 @@ export const profileData: ProfileData = {
       url: "https://www.credly.com/badges/d5bba642-e9df-4598-9ff4-f0d94eddcb06",
       icon: "Award",
       handle: "GitHub Certified"
-    },
-    {
-      name: "Taplink",
-      url: "https://taplink.cc/JesusGil",
-      icon: "ExternalLink",
-      handle: "JesusGil"
     },
     {
       name: "Telegram",

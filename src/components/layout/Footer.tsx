@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Github, Linkedin, Send, Terminal, Clock, Award, GitBranch } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Send, Terminal, Clock, Award } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { profileData } from '../../data/portfolioData';
 import { useLanguage } from '../../contexts/LanguageContext';
@@ -44,15 +44,6 @@ const Footer: React.FC = () => {
               aria-label="GitHub"
             >
               <Github size={18} />
-            </a>
-            <a
-              href="https://github.com/JesusRgil"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors"
-              aria-label="GitHub Lab"
-            >
-              <GitBranch size={18} />
             </a>
             <a
               href="https://www.linkedin.com/in/jesusgil-engineer"

@@ -2,89 +2,80 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { educationList, certificationsList, languagesList } from '../../data/portfolioData';
 import { useLanguage } from '../../contexts/LanguageContext';
-import { GraduationCap, Award, ExternalLink, Globe2, CheckCircle } from 'lucide-react';
+import { ExternalLink, CheckCircle } from 'lucide-react';
 
 const EducationSection: React.FC = () => {
   const { t, language } = useLanguage();
 
   return (
-    <section id="education" className="scroll-mt-20 md:scroll-mt-24 py-20 md:py-24 relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+    <section
+      id="education"
+      className="scroll-mt-20 md:scroll-mt-24 py-20 md:py-24 border-t border-slate-200 dark:border-slate-800"
+    >
+      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+
         {/* Section Header */}
-        <div className="max-w-2xl mb-10">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-primary-500/10 dark:bg-cyan-500/10 text-primary-600 dark:text-cyan-400 mb-3">
-            <span>ACADEMIC FOUNDATIONS</span>
-          </div>
-          <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-900 dark:text-white mb-3">
+        <div className="mb-10">
+          <h2 className="text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900 dark:text-white mb-2">
             {t.sections.educationTitle}
           </h2>
-          <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300">
+          <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">
             {t.sections.educationSubtitle}
           </p>
         </div>
 
-        {/* Education & Scholarships Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        {/* Education Entries */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 mb-14">
           {educationList.map((edu, idx) => (
-            <motion.div
+            <motion.article
               key={edu.id}
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
-              transition={{ duration: 0.4, delay: idx * 0.1 }}
-              className="card-engineering p-6 md:p-8 flex flex-col justify-between hover:border-primary-500/40 dark:hover:border-cyan-500/40"
+              transition={{ duration: 0.35, delay: idx * 0.05 }}
+              className="border-t border-slate-200 dark:border-slate-800 py-6"
             >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="p-3 rounded-xl bg-slate-100 dark:bg-slate-800 border border-slate-200/60 dark:border-slate-700/60">
-                    <GraduationCap className="text-cyan-400" size={24} />
-                  </div>
-                  <span className="text-xs font-mono font-semibold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                    {edu.period}
-                  </span>
-                </div>
-
-                <h3 className="text-xl font-bold text-slate-900 dark:text-white mb-2">
+              <div className="flex items-baseline justify-between gap-3 mb-1">
+                <h3 className="text-base font-semibold text-slate-900 dark:text-white">
                   {edu.degree[language]}
                 </h3>
-
-                <p className="text-sm font-semibold text-primary-600 dark:text-cyan-400 mb-4">
-                  {edu.institution} — {edu.location}
-                </p>
-
-                {edu.scholarshipOrDistinction && (
-                  <p className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed bg-slate-50 dark:bg-slate-950/70 p-4 rounded-xl border border-slate-200 dark:border-slate-800 font-normal">
-                    {edu.scholarshipOrDistinction[language]}
-                  </p>
-                )}
+                <span className="text-xs font-mono text-slate-500 dark:text-slate-400 whitespace-nowrap">
+                  {edu.period}
+                </span>
               </div>
-            </motion.div>
+
+              <p className="text-xs font-medium text-cyan-700 dark:text-cyan-400 mb-3">
+                {edu.institution} — {edu.location}
+              </p>
+
+              {edu.scholarshipOrDistinction && (
+                <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  {edu.scholarshipOrDistinction[language]}
+                </p>
+              )}
+            </motion.article>
           ))}
         </div>
 
         {/* Certifications Subsection */}
-        <div className="mb-10">
-          <div className="flex items-center gap-2 mb-8">
-            <Award className="text-cyan-400" size={24} />
-            <h3 className="text-2xl font-bold text-slate-900 dark:text-white">
-              {t.sections.certificationsTitle}
-            </h3>
-          </div>
+        <div className="mb-14">
+          <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+            {t.sections.certificationsTitle}
+          </h3>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12">
             {certificationsList.map((cert, index) => (
-              <motion.div
+              <motion.article
                 key={cert.id}
-                initial={{ opacity: 0, y: 15 }}
+                initial={{ opacity: 0, y: 8 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ duration: 0.35, delay: index * 0.05 }}
-                className="card-engineering p-5 flex flex-col justify-between hover:border-cyan-500/50"
+                transition={{ duration: 0.3, delay: (index % 3) * 0.05 }}
+                className="border-t border-slate-200 dark:border-slate-800 py-5 flex flex-col justify-between gap-4"
               >
                 <div>
-                  <div className="flex items-start justify-between gap-2 mb-2">
-                    <h4 className="font-bold text-slate-900 dark:text-white text-base">
+                  <div className="flex items-start justify-between gap-2 mb-1">
+                    <h4 className="text-sm font-semibold text-slate-900 dark:text-white">
                       {cert.name}
                     </h4>
                     {cert.credentialUrl && (
@@ -92,23 +83,26 @@ const EducationSection: React.FC = () => {
                         href={cert.credentialUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-primary-600 dark:text-cyan-400 hover:scale-110 transition-transform p-1"
+                        className="text-cyan-700 dark:text-cyan-400 hover:text-cyan-900 dark:hover:text-cyan-300 transition-colors p-0.5 flex-shrink-0 rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-600 dark:focus-visible:ring-cyan-400"
                         aria-label={`Ver credencial oficial de ${cert.name}`}
                         title="Ver credencial en Credly"
                       >
-                        <ExternalLink size={16} />
+                        <ExternalLink size={15} />
                       </a>
                     )}
                   </div>
 
-                  <p className="text-xs font-semibold text-slate-600 dark:text-slate-300 mb-3">
+                  <p className="text-xs text-slate-500 dark:text-slate-400 mb-3">
                     {cert.issuer}
                   </p>
 
                   {cert.skills && (
                     <div className="flex flex-wrap gap-1.5">
                       {cert.skills.map((s) => (
-                        <span key={s} className="text-[11px] font-mono font-medium px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700/80">
+                        <span
+                          key={s}
+                          className="px-2 py-0.5 rounded text-xs text-slate-700 dark:text-slate-300 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800"
+                        >
                           {s}
                         </span>
                       ))}
@@ -117,42 +111,36 @@ const EducationSection: React.FC = () => {
                 </div>
 
                 {cert.credentialUrl && (
-                  <div className="mt-4 pt-3 border-t border-slate-200/60 dark:border-slate-800/80">
+                  <div>
                     <a
                       href={cert.credentialUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-primary-600 dark:text-cyan-400 hover:underline"
+                      className="inline-flex items-center gap-1.5 text-xs font-mono font-medium text-cyan-700 dark:text-cyan-400 hover:underline rounded focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-600 dark:focus-visible:ring-cyan-400"
                     >
-                      <CheckCircle size={13} className="text-emerald-500" />
+                      <CheckCircle size={13} className="text-emerald-600 dark:text-emerald-400 flex-shrink-0" />
                       <span>{t.buttons.verifyCredential}</span>
                     </a>
                   </div>
                 )}
-              </motion.div>
+              </motion.article>
             ))}
           </div>
         </div>
 
         {/* Languages Subsection */}
         <div>
-          <div className="flex items-center gap-2 mb-6">
-            <Globe2 className="text-cyan-400" size={22} />
-            <h3 className="text-xl font-bold text-slate-900 dark:text-white">
-              {t.sections.languagesTitle}
-            </h3>
-          </div>
+          <h3 className="text-xs font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-4">
+            {t.sections.languagesTitle}
+          </h3>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div className="border-t border-slate-200 dark:border-slate-800 py-5 grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-3">
             {languagesList.map((lang) => (
-              <div
-                key={lang.name.es}
-                className="card-engineering p-4 flex flex-col justify-center"
-              >
-                <span className="font-bold text-base text-slate-900 dark:text-white mb-1">
+              <div key={lang.name.es} className="flex flex-col gap-0.5 min-w-0">
+                <span className="text-sm font-semibold text-slate-900 dark:text-white">
                   {lang.name[language]}
                 </span>
-                <span className="text-xs text-slate-600 dark:text-slate-400 leading-normal">
+                <span className="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">
                   {lang.proficiency[language]}
                 </span>
               </div>
