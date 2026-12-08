@@ -8,8 +8,8 @@ const LanguageSelector: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   const languages = [
-    { code: 'es' as Language, name: 'Español', flag: '🇪🇸' },
-    { code: 'en' as Language, name: 'English', flag: '🇺🇸' }
+    { code: 'es' as Language, name: 'Español' },
+    { code: 'en' as Language, name: 'English' }
   ];
 
   const currentLanguage = languages.find(lang => lang.code === language);
@@ -28,7 +28,6 @@ const LanguageSelector: React.FC = () => {
         aria-label="Select language"
       >
         <Globe size={16} className="text-primary-500 dark:text-cyan-400" />
-        <span className="text-base">{currentLanguage?.flag}</span>
         <span className="uppercase text-xs font-semibold tracking-wider">{currentLanguage?.code}</span>
         <ChevronDown size={14} className={`transition-transform duration-200 ${isOpen ? 'rotate-180' : ''}`} />
       </button>
@@ -51,7 +50,6 @@ const LanguageSelector: React.FC = () => {
                     : 'text-slate-700 dark:text-slate-300'
                 }`}
               >
-                <span className="text-base">{lang.flag}</span>
                 <span>{lang.name}</span>
                 {language === lang.code && (
                   <div className="ml-auto w-1.5 h-1.5 bg-primary-500 dark:bg-cyan-400 rounded-full"></div>
