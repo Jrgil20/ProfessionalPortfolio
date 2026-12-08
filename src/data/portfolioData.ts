@@ -25,7 +25,7 @@ export const profileData: ProfileData = {
     en: "Software Engineer | Backend & Full-Stack (TypeScript / Python) | AI Systems"
   },
   heroPitch: {
-    es: "Ingeniero de Software enfocado en Backend y Sistemas de IA. Escolaridad culminada en Ingeniería Informática (UCAB), disponibilidad full-time desde enero 2027. Despliego sistemas en producción para clientes en EE. UU. con TypeScript, Supabase y PostgreSQL, y entreno Small Language Models locales con validación estática AST.",
+    es: "Ingeniero de Software enfocado en Backend y Sistemas de IA. Carga académica 100% completada en Ingeniería Informática (UCAB), disponibilidad full-time desde enero 2027. Despliego sistemas en producción para clientes en EE. UU. con TypeScript, Supabase y PostgreSQL, y entreno Small Language Models locales con validación estática AST.",
     en: "Software Engineer focused on Backend and AI Systems. Coursework completed in Informatics Engineering at UCAB, available full-time from January 2027. I ship production systems for US clients with TypeScript, Supabase and PostgreSQL, and fine-tune local Small Language Models with deterministic AST validation."
   },
   fullAbout: {
@@ -742,8 +742,8 @@ export const experienceTimeline: ExperienceItem[] = [
   {
     id: "edge-clean-copilot",
     role: {
-      es: "Autor — Trabajo Especial de Grado",
-      en: "Author — Capstone Thesis"
+      es: "Autor / Investigador",
+      en: "Author / Researcher"
     },
     organization: "Edge Clean Copilot 1.5B (Hugging Face)",
     period: "Oct 2026 – Present",
@@ -888,8 +888,8 @@ export const educationList: EducationItem[] = [
     period: "2022 – 2026",
     location: "Caracas, Venezuela",
     scholarshipOrDistinction: {
-      es: "Escolaridad 100% culminada en diciembre 2026. Fase actual: Trabajo Especial de Grado (SLM + validación AST).",
-      en: "Coursework 100% completed in December 2026. Current phase: capstone thesis (SLM + AST validation)."
+      es: "Carga académica 100% completada en diciembre 2026. Tesis en curso.",
+      en: "100% of coursework completed in December 2026. Thesis in progress."
     }
   },
   {

@@ -49,7 +49,7 @@ export const projectsData: Project[] = [
     id: 'edge-clean-copilot',
     title: 'Edge Clean Copilot 1.5B',
     description: 'SLM de código afinado con LoRA y cuantizado a 4 bits, acoplado a un validador AST que impone Clean Architecture sin conexión.',
-    longDescription: 'Trabajo Especial de Grado: fine-tuning QLoRA de Qwen2.5-Coder-1.5B en una NVIDIA DGX Spark, cuantización GGUF Q4_K_M para inferencia local con Ollama/llama.cpp y un validador estático AST que rechaza imports y dependencias que violen las capas de Clean Architecture. El modelo propone; el parser decide. Publicado en Hugging Face como jrgil/edge-clean-copilot-1.5b-gguf.',
+    longDescription: 'Proyecto de investigación aplicada: fine-tuning QLoRA de Qwen2.5-Coder-1.5B en una NVIDIA DGX Spark, cuantización GGUF Q4_K_M para inferencia local con Ollama/llama.cpp y un validador estático AST que rechaza imports y dependencias que violen las capas de Clean Architecture. El modelo propone; el parser decide. Publicado en Hugging Face como jrgil/edge-clean-copilot-1.5b-gguf.',
     imageUrl: '',
     technologies: [
       { name: 'Python', color: '#3776AB' },

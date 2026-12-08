@@ -54,7 +54,7 @@ const AboutSection: React.FC = () => {
 
             <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed mb-4">
               {es
-                ? 'Ingeniero de Software con escolaridad culminada en Ingeniería Informática (UCAB) y disponibilidad full-time desde enero 2027. Trabajo en el punto donde el backend se encuentra con la IA: sistemas que corren en producción y modelos que se pueden verificar.'
+                ? 'Ingeniero de Software con la carga académica 100% completada en Ingeniería Informática (UCAB) y disponibilidad full-time desde enero 2027. Trabajo en el punto donde el backend se encuentra con la IA: sistemas que corren en producción y modelos que se pueden verificar.'
                 : 'Software Engineer with completed Informatics Engineering coursework at UCAB and full-time availability from January 2027. I work where backend meets AI: systems that run in production and models that can be verified.'}
             </p>
 
