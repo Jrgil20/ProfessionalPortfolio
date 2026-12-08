@@ -11,10 +11,8 @@ import {
   Github,
   Linkedin,
   Terminal,
-  Clock,
   Award,
   ExternalLink,
-  GitBranch,
   Instagram
 } from 'lucide-react';
 
@@ -31,11 +29,9 @@ const ContactSection: React.FC = () => {
   const getSocialIcon = (name: string) => {
     switch (name) {
       case 'GitHub': return <Github size={16} className="flex-shrink-0" />;
-      case 'GitHub Lab': return <GitBranch size={16} className="flex-shrink-0" />;
       case 'LinkedIn': return <Linkedin size={16} className="flex-shrink-0" />;
       case 'Telegram': return <Send size={16} className="flex-shrink-0" />;
       case 'Codeforces': return <Terminal size={16} className="flex-shrink-0" />;
-      case 'WakaTime': return <Clock size={16} className="flex-shrink-0" />;
       case 'Credly': return <Award size={16} className="flex-shrink-0" />;
       case 'Instagram': return <Instagram size={16} className="flex-shrink-0" />;
       default: return <ExternalLink size={16} className="flex-shrink-0" />;
