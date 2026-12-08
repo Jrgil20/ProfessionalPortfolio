@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowUp, Github, Linkedin, Send, Terminal, Clock, Award } from 'lucide-react';
+import { ArrowUp, Github, Linkedin, Send, Terminal, Award } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { profileData } from '../../data/portfolioData';
 import { useLanguage } from '../../contexts/LanguageContext';
@@ -62,15 +62,6 @@ const Footer: React.FC = () => {
               aria-label="Codeforces"
             >
               <Terminal size={18} />
-            </a>
-            <a
-              href="https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors"
-              aria-label="WakaTime"
-            >
-              <Clock size={18} />
             </a>
             <a
               href="https://www.credly.com/badges/d5bba642-e9df-4598-9ff4-f0d94eddcb06"

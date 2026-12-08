@@ -61,12 +61,6 @@ export const profileData: ProfileData = {
       handle: "Jrgil20"
     },
     {
-      name: "WakaTime",
-      url: "https://wakatime.com/@d7762116-da4a-46bb-85a2-830cd446d82b",
-      icon: "Clock",
-      handle: "d7762116"
-    },
-    {
       name: "Credly",
       url: "https://www.credly.com/badges/d5bba642-e9df-4598-9ff4-f0d94eddcb06",
       icon: "Award",
