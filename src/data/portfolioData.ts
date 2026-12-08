@@ -17,20 +17,20 @@ export const profileData: ProfileData = {
     en: "Caracas, Venezuela"
   },
   availability: {
-    es: "Disponible Presencial/Híbrido en Caracas o 100% Remoto",
-    en: "Available On-site/Hybrid in Caracas or 100% Remote"
+    es: "Caracas · presencial, híbrido o remoto",
+    en: "Caracas · on-site, hybrid or remote"
   },
   headline: {
-    es: "Software Engineer | Backend & Full-Stack (TypeScript / Node.js / Python / Java) | Sistemas de Bajo Nivel, IA Aplicada & Web3",
-    en: "Software Engineer | Backend & Full-Stack (TypeScript / Node.js / Python / Java) | Low-Level Systems, Applied AI & Web3"
+    es: "Software Engineer | Backend & Full-Stack (TypeScript / Python) | AI Systems",
+    en: "Software Engineer | Backend & Full-Stack (TypeScript / Python) | AI Systems"
   },
   heroPitch: {
-    es: "Desarrollador de Software y estudiante de Ingeniería Informática en la UCAB. Construyo sistemas desde primeros principios: desde arquitecturas Backend, APIs REST y aplicaciones Full-Stack hasta programación de bajo nivel (C/C++/Go/NASM), algoritmos competitivos (ICPC), agentes de IA y soluciones Web3.",
-    en: "Software Developer and Informatics Engineering (CS) student at UCAB. I build software from first principles: ranging from Backend architectures, REST APIs, and Full-Stack apps to low-level systems (C/C++/Go/NASM), competitive algorithms (ICPC), Applied AI agents, and Web3 protocols."
+    es: "Ingeniero de Software enfocado en Backend y Sistemas de IA. Escolaridad culminada en Ingeniería Informática (UCAB), disponibilidad full-time desde enero 2027. Despliego sistemas en producción para clientes en EE. UU. con TypeScript, Supabase y PostgreSQL, y entreno Small Language Models locales con validación estática AST.",
+    en: "Software Engineer focused on Backend and AI Systems. Coursework completed in Informatics Engineering at UCAB, available full-time from January 2027. I ship production systems for US clients with TypeScript, Supabase and PostgreSQL, and fine-tune local Small Language Models with deterministic AST validation."
   },
   fullAbout: {
-    es: "Me apasiona tanto entender cómo funciona el software por debajo del capó (memoria dinámica, arquitectura de computadores, impacto de caché y optimización en C/C++/Go/NASM) como llevar productos reales a producción con TypeScript, Node.js, Python, Java y React. Disfruto participar y organizar eventos tecnológicos: desde hackathones de IA y Web3 hasta competencias algorítmicas (ICPC / Codeforces) y Game Jams.",
-    en: "I enjoy going deep into how systems work under the hood (dynamic memory, computer architecture, cache performance, and C/C++/Go/NASM) while shipping production-ready applications with TypeScript, Node.js, Python, Java, and React. I actively build in AI and Web3 hackathons, compete in algorithmic contests (ICPC / Codeforces), participate in Game Jams, and lead developer communities."
+    es: "Trabajo donde el backend se encuentra con la IA: backends orientados a eventos (Node.js, FastAPI, Postgres con RLS, webhooks idempotentes) y modelos pequeños que corren offline con verificación simbólica. Gané el 1.er lugar en Venezuela en Platanus Hack 26 y quedé #11 de 48 equipos en Ejecución en la final de Santiago. Complemento con base algorítmica (ICPC), experiencia enterprise (IBM Z/COBOL) y organización de comunidades técnicas: 3 ediciones de GitHub Copilot Dev Days en la UCAB.",
+    en: "I work where backend meets AI: event-driven backends (Node.js, FastAPI, Postgres with RLS, idempotent webhooks) and small models that run offline with symbolic verification. I won 1st place in Venezuela at Platanus Hack 26 and ranked #11 of 48 teams in Execution at the Santiago finals. Backed by an algorithmic foundation (ICPC), enterprise experience (IBM Z/COBOL), and community leadership: three editions of GitHub Copilot Dev Days at UCAB."
   },
   photoUrl: "https://avatars.githubusercontent.com/u/131034722?v=4",
   email: "fariasjr223@gmail.com",
@@ -49,10 +49,16 @@ export const profileData: ProfileData = {
       handle: "JesusRgil"
     },
     {
+      name: "Hugging Face",
+      url: "https://huggingface.co/jrgil",
+      icon: "ExternalLink",
+      handle: "jrgil"
+    },
+    {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/jesus-r-gil/",
+      url: "https://www.linkedin.com/in/jesusgil-engineer",
       icon: "Linkedin",
-      handle: "jesus-r-gil"
+      handle: "jesusgil-engineer"
     },
     {
       name: "Codeforces",
@@ -95,6 +101,19 @@ export const profileData: ProfileData = {
 
 export const impactMetrics: MetricItem[] = [
   {
+    id: "platanus-hack-26",
+    value: "1.º VE",
+    label: {
+      es: "Platanus Hack 26 · #11/48 en Ejecución",
+      en: "Platanus Hack 26 · #11/48 in Execution"
+    },
+    description: {
+      es: "1.er lugar en Venezuela con mus3o; #11 de 48 equipos en Ejecución en la final presencial de Santiago de Chile, sobre una simulación Monte Carlo de 52 comunas.",
+      en: "1st place in Venezuela with mus3o; #11 of 48 teams in Execution at the Santiago finals, built on a Monte Carlo simulation across 52 communes."
+    },
+    highlight: "Hackathon Victory"
+  },
+  {
     id: "github-contributions",
     value: "+1,480",
     label: {
@@ -124,10 +143,10 @@ export const impactMetrics: MetricItem[] = [
   },
   {
     id: "wakatime-hours",
-    value: "#19 Nac. | 494h+",
+    value: "#19 Nac.",
     label: {
-      es: "WakaTime Nacional (Venezuela)",
-      en: "National WakaTime Rank (Venezuela)"
+      es: "WakaTime Venezuela · 494h+",
+      en: "WakaTime Venezuela · 494h+"
     },
     description: {
       es: "Más de 494 horas registradas de código activo y desarrollo asistido por IA.",
@@ -138,10 +157,10 @@ export const impactMetrics: MetricItem[] = [
   },
   {
     id: "hackathons",
-    value: "1.er Lugar & Top 27",
+    value: "2× 1.º",
     label: {
-      es: "Premios en Hackathones",
-      en: "Hackathon Awards"
+      es: "Hackathones · Top 27 LATAM",
+      en: "Hackathons · Top 27 LATAM"
     },
     description: {
       es: "Ganador SolucionaLab (IA/NLP 2025) y Top 27 LATAM en Dev3pack Global Hackathon (Solana Web3 2026).",
@@ -151,14 +170,14 @@ export const impactMetrics: MetricItem[] = [
   },
   {
     id: "copilot-dev-days",
-    value: "3 Ediciones",
+    value: "3",
     label: {
-      es: "GitHub Copilot Dev Days",
-      en: "GitHub Copilot Dev Days"
+      es: "Ediciones de GitHub Copilot Dev Days",
+      en: "GitHub Copilot Dev Days editions"
     },
     description: {
-      es: "Lead Organizer: 2 ediciones realizadas y una 3.ª próxima a iniciar para la formación comunitaria.",
-      en: "Lead Organizer: 2 editions hosted and a 3rd underway, training engineers in modern AI workflows."
+      es: "Lead Organizer de 3 ediciones completadas: agenda técnica, laboratorios de ingeniería con IA y CTFs de revisión de código y seguridad.",
+      en: "Lead Organizer of 3 completed editions: technical agenda, AI engineering labs, and code review/security CTFs."
     },
     highlight: "Community Leadership"
   }
@@ -172,15 +191,15 @@ export const skillCategories: SkillCategory[] = [
       en: "Core Languages"
     },
     skills: [
-      "TypeScript (36.7% en GitHub)",
-      "Java (22.4%)",
-      "JavaScript (14.4%)",
+      "TypeScript",
       "Python",
+      "JavaScript",
+      "SQL",
+      "Java",
       "C",
       "C++",
-      "SQL (PL/pgSQL, MySQL)",
       "Go",
-      "Ensamblador x86 (NASM)"
+      "COBOL (básico)"
     ]
   },
   {
@@ -192,29 +211,32 @@ export const skillCategories: SkillCategory[] = [
     skills: [
       "Node.js",
       "Express",
-      "Diseño de APIs RESTful",
-      "PostgreSQL (PL/pgSQL, Triggers, Funciones)",
+      "FastAPI",
+      "APIs REST",
+      "PostgreSQL",
+      "Supabase (RLS, Edge Functions)",
       "MySQL",
-      "JDBC",
-      "E/S Asíncrona",
-      "Arquitectura Limpia (Clean Architecture)",
-      "Domain-Driven Design (DDD)",
-      "Aspect-Oriented Programming (AOP)"
+      "Cloudflare Workers",
+      "Docker",
+      "Clean Architecture",
+      "DDD"
     ]
   },
   {
     id: "ai-agents",
     title: {
-      es: "Inteligencia Artificial & Procesos Agénticos",
-      en: "AI & Agentic Workflows"
+      es: "IA Aplicada & Sistemas",
+      en: "Applied AI & Systems"
     },
     skills: [
-      "Azure AI Foundry",
-      "Agentes NLP",
-      "Orquestación de LLMs",
-      "Ingeniería de Prompts",
-      "Flujos Agénticos con BDD/SDD (Gherkin)",
-      "GitHub Copilot"
+      "LLMs / SLMs",
+      "LoRA / QLoRA",
+      "GGUF / llama.cpp",
+      "Servidores MCP",
+      "RAG",
+      "Validación AST",
+      "Agentes y orquestación",
+      "Azure AI Foundry"
     ]
   },
   {
@@ -269,6 +291,106 @@ export const skillCategories: SkillCategory[] = [
 ];
 
 export const projectsData: Project[] = [
+  {
+    id: "zivo",
+    title: "Zivo — Order Tracking Platform",
+    headline: {
+      es: "Backend en Producción para Cliente de EE. UU. (Ortega Dry Cleaners)",
+      en: "Production Backend for a US Client (Ortega Dry Cleaners)"
+    },
+    description: {
+      es: "Plataforma de rastreo de órdenes y notificaciones transaccionales SMS/WhatsApp para una tintorería en Estados Unidos, desplegada y operando en producción.",
+      en: "Order-tracking and transactional SMS/WhatsApp notification platform for a US dry-cleaning business, deployed and running in production."
+    },
+    highlights: [
+      {
+        es: "Backend: Supabase Edge Functions con TypeScript, PostgreSQL y Row-Level Security por cliente.",
+        en: "Backend: Supabase Edge Functions with TypeScript, PostgreSQL, and per-tenant Row-Level Security."
+      },
+      {
+        es: "Integridad: webhooks idempotentes y lookup de órdenes mediante tokens criptográficos.",
+        en: "Integrity: idempotent webhooks and order lookup through cryptographic tokens."
+      },
+      {
+        es: "Mensajería: Twilio con cumplimiento A2P para notificaciones transaccionales en EE. UU.",
+        en: "Messaging: Twilio with A2P compliance for transactional notifications in the US."
+      }
+    ],
+    categories: ["backend-fullstack"],
+    stack: ["TypeScript", "Supabase Edge Functions", "PostgreSQL", "RLS", "Twilio", "A2P"],
+    liveUrl: "https://ortegadrycleaners.com",
+    badge: {
+      type: "private",
+      label: {
+        es: "Código privado · en producción",
+        en: "Private code · in production"
+      }
+    }
+  },
+  {
+    id: "edge-clean-copilot",
+    title: "Edge Clean Copilot 1.5B",
+    headline: {
+      es: "SLM Local + Validador Simbólico de Arquitectura",
+      en: "Local SLM + Symbolic Architecture Validator"
+    },
+    description: {
+      es: "Modelo de código de 1.5B parámetros afinado con LoRA, cuantizado a 4 bits y acoplado a un validador AST que impone Clean Architecture sin conexión.",
+      en: "1.5B-parameter code model fine-tuned with LoRA, quantized to 4 bits, and paired with an AST validator that enforces Clean Architecture offline."
+    },
+    highlights: [
+      {
+        es: "Entrenamiento: QLoRA sobre Qwen2.5-Coder-1.5B en NVIDIA DGX Spark.",
+        en: "Training: QLoRA on Qwen2.5-Coder-1.5B on an NVIDIA DGX Spark."
+      },
+      {
+        es: "Inferencia: GGUF Q4_K_M para Ollama / llama.cpp en hardware de consumo.",
+        en: "Inference: Q4_K_M GGUF for Ollama / llama.cpp on consumer hardware."
+      },
+      {
+        es: "Verificación: el modelo propone, el AST decide; imports fuera de capa se rechazan de forma determinista.",
+        en: "Verification: the model proposes, the AST decides; out-of-layer imports are rejected deterministically."
+      }
+    ],
+    categories: ["ai-agents", "backend-fullstack"],
+    stack: ["Python", "LoRA / QLoRA", "Qwen2.5-Coder", "GGUF", "llama.cpp", "AST"],
+    repoUrl: "https://huggingface.co/jrgil/edge-clean-copilot-1.5b-gguf"
+  },
+  {
+    id: "mus3o-platanus",
+    title: "mus3o — Palacio de la Memoria 3D",
+    headline: {
+      es: "1.er Lugar Venezuela · Platanus Hack 26",
+      en: "1st Place Venezuela · Platanus Hack 26"
+    },
+    description: {
+      es: "Palacio de la memoria 3D en React Three Fiber con un DSL espacial propio y un motor Monte Carlo para simular 52 comunas en 36 horas.",
+      en: "3D memory palace built with React Three Fiber, a custom spatial DSL, and a Monte Carlo engine simulating 52 communes in 36 hours."
+    },
+    highlights: [
+      {
+        es: "Competencia: 1.er lugar nacional en Venezuela y clasificación a la final presencial en Santiago de Chile.",
+        en: "Competition: 1st place nationally in Venezuela and qualification to the on-site finals in Santiago, Chile."
+      },
+      {
+        es: "Resultado: #11 de 48 equipos (Top 23%) en Ejecución sobre 52 comunas.",
+        en: "Result: #11 of 48 teams (Top 23%) in Execution across 52 communes."
+      },
+      {
+        es: "Ejecución: decisiones de alcance y arquitectura tomadas y defendidas en 36 horas.",
+        en: "Execution: scope and architecture decisions made and defended within 36 hours."
+      }
+    ],
+    categories: ["systems-algorithms"],
+    stack: ["React Three Fiber", "TypeScript", "DSL espacial", "Monte Carlo"],
+    badge: {
+      type: "hackathon",
+      label: {
+        es: "1.er lugar Venezuela",
+        en: "1st place Venezuela"
+      }
+    }
+  },
   {
     id: "arrowmaze",
     title: "ArrowMaze",
@@ -601,16 +723,50 @@ export const projectsData: Project[] = [
 
 export const experienceTimeline: ExperienceItem[] = [
   {
+    id: "zivo",
+    role: {
+      es: "Ingeniero Líder Backend y Cloud",
+      en: "Lead Backend & Cloud Engineer"
+    },
+    organization: "Zivo — Cliente EE. UU.: Ortega Dry Cleaners",
+    period: "Sep 2026 – Present",
+    description: {
+      es: "Arquitectura y despliegue en producción de una plataforma de rastreo de órdenes y notificaciones SMS/WhatsApp: Supabase Edge Functions con TypeScript, PostgreSQL con RLS, tokens criptográficos, webhooks idempotentes y cumplimiento A2P con Twilio.",
+      en: "Architected and shipped into production an order-tracking and SMS/WhatsApp notification platform: Supabase Edge Functions in TypeScript, PostgreSQL with RLS, cryptographic tokens, idempotent webhooks, and A2P compliance with Twilio."
+    },
+    badge: {
+      es: "Producción · Cliente EE. UU.",
+      en: "Production · US Client"
+    }
+  },
+  {
+    id: "edge-clean-copilot",
+    role: {
+      es: "Autor — Trabajo Especial de Grado",
+      en: "Author — Capstone Thesis"
+    },
+    organization: "Edge Clean Copilot 1.5B (Hugging Face)",
+    period: "Oct 2026 – Present",
+    description: {
+      es: "Fine-tuning QLoRA de Qwen2.5-Coder-1.5B, cuantización GGUF Q4_K_M y validación estática AST para imponer Clean Architecture en inferencia local sobre DGX Spark. Modelo publicado en Hugging Face.",
+      en: "QLoRA fine-tuning of Qwen2.5-Coder-1.5B, Q4_K_M GGUF quantization, and AST static validation to enforce Clean Architecture in local inference on DGX Spark. Model published on Hugging Face."
+    },
+    badge: {
+      es: "AI Systems · Publicado",
+      en: "AI Systems · Published"
+    }
+  },
+  {
     id: "copilot-dev-days",
     role: {
       es: "Lead Organizer",
       en: "Lead Organizer"
     },
-    organization: "GitHub Copilot Dev Days (3 Ediciones)",
+    organization: "GitHub Copilot Dev Days",
     period: "2025 – 2026",
     description: {
-      es: "Coordinación de la agenda técnica y logística de 3 ediciones del evento (2 ediciones realizadas y una 3.ª próxima a iniciar) enfocado en ingeniería de software asistida por IA; dirección de sesiones prácticas sobre ingeniería de prompts, depuración asistida y validación de código en tiempo real.",
-      en: "Coordinated technical agenda and logistics for 3 editions of the event (2 editions completed and a 3rd underway) focused on AI-assisted software engineering; led hands-on workshops on prompt engineering, AI debugging, and real-time code verification."
+      es: "Coordinación de la agenda técnica y logística de 3 ediciones completadas del evento, enfocado en ingeniería de software asistida por IA; dirección de sesiones prácticas sobre ingeniería de prompts, depuración asistida y validación de código en tiempo real.",
+      en: "Coordinated the technical agenda and logistics of 3 completed editions focused on AI-assisted software engineering; led hands-on workshops on prompt engineering, AI debugging, and real-time code verification."
     },
     badge: {
       es: "Liderazgo & Formación IA",
@@ -620,14 +776,14 @@ export const experienceTimeline: ExperienceItem[] = [
   {
     id: "ibm-z-ambassador",
     role: {
-      es: "IBM Z Student Ambassador (Cohorte 2025–2026)",
-      en: "IBM Z Student Ambassador (2025–2026 Cohort)"
+      es: "IBM Z Student Ambassador (Cohortes 2025–2027)",
+      en: "IBM Z Student Ambassador (2025–2027 Cohorts)"
     },
     organization: "IBM Z",
-    period: "2025 – 2026",
+    period: "2025 – 2027",
     description: {
-      es: "Promoción de tecnologías de computación empresarial y mainframes a nivel universitario; diseño y ponencia de 'Introduction to Enterprise Computing' en la UCAB y formación de estudiantes en Python, manejo de datasets y COBOL durante el IBM Z Career Connection.",
-      en: "Advocated enterprise computing and mainframes at the university level; designed and delivered 'Introduction to Enterprise Computing' at UCAB, training students in Python, dataset handling, and COBOL during IBM Z Career Connection."
+      es: "Seleccionado en dos cohortes consecutivas; promoción de computación empresarial y mainframes a nivel universitario, ponencia de 'Introduction to Enterprise Computing' en la UCAB y formación de estudiantes en Python, datasets y COBOL durante el IBM Z Career Connection.",
+      en: "Selected across two consecutive cohorts; advocated enterprise computing and mainframes at the university level, delivered 'Introduction to Enterprise Computing' at UCAB, and trained students in Python, datasets, and COBOL during IBM Z Career Connection."
     },
     badge: {
       es: "Enterprise Computing",
@@ -649,6 +805,23 @@ export const experienceTimeline: ExperienceItem[] = [
     badge: {
       es: "Victoria en Hackathon",
       en: "Hackathon Victory"
+    }
+  },
+  {
+    id: "platanus-hack-26",
+    role: {
+      es: "1.er Lugar Venezuela — Participante",
+      en: "1st Place Venezuela — Participant"
+    },
+    organization: "Platanus Hack 26",
+    period: "Oct – Nov 2026",
+    description: {
+      es: "Primer lugar nacional con mus3o, un palacio de la memoria 3D en React Three Fiber; en la final presencial de Santiago de Chile el motor de simulación urbana Monte Carlo sobre 52 comunas quedó #11 de 48 equipos (Top 23%) en Ejecución.",
+      en: "1st place nationally with mus3o, a 3D memory palace built in React Three Fiber; at the on-site finals in Santiago, Chile, the Monte Carlo urban simulation engine across 52 communes ranked #11 of 48 teams (Top 23%) in Execution."
+    },
+    badge: {
+      es: "Victoria Nacional",
+      en: "National Victory"
     }
   },
   {
@@ -712,11 +885,11 @@ export const educationList: EducationItem[] = [
       es: "Ingeniería Informática (Computer Science & Software Engineering)",
       en: "Informatics Engineering (Computer Science & Software Engineering)"
     },
-    period: "En curso (2022 – Presente)",
+    period: "2022 – 2026",
     location: "Caracas, Venezuela",
     scholarshipOrDistinction: {
-      es: "Formación integral con foco en arquitectura de computadores, bajo nivel, algoritmos, bases de datos y sistemas distribuidos.",
-      en: "Comprehensive curriculum focused on computer architecture, low-level systems, algorithms, databases, and distributed architectures."
+      es: "Escolaridad 100% culminada en diciembre 2026. Fase actual: Trabajo Especial de Grado (SLM + validación AST).",
+      en: "Coursework 100% completed in December 2026. Current phase: capstone thesis (SLM + AST validation)."
     }
   },
   {
@@ -792,8 +965,8 @@ export const languagesList: LanguageItem[] = [
       en: "English"
     },
     proficiency: {
-      es: "Intermedio (B1 — Lectura fluida de documentación técnica y preparación funcional activa)",
-      en: "Intermediate (B1 — Fluent technical documentation reading & active conversational practice)"
+      es: "B1 · lectura técnica fluida y práctica activa de conversación",
+      en: "B1 · fluent technical reading and active speaking practice"
     }
   },
   {

@@ -43,11 +43,11 @@ const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="scroll-mt-20 md:scroll-mt-24 py-20 md:py-28 bg-slate-100/60 dark:bg-slate-900/40 border-t border-slate-200/80 dark:border-slate-800/80 relative">
+    <section id="contact" className="scroll-mt-20 md:scroll-mt-24 py-20 md:py-24 bg-slate-100 dark:bg-slate-900/40 border-t border-slate-200 dark:border-slate-800 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="max-w-2xl mb-10">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-primary-500/10 dark:bg-cyan-500/10 text-primary-600 dark:text-cyan-400 mb-3">
             <span>GET IN TOUCH</span>
           </div>

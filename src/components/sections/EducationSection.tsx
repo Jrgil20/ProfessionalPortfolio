@@ -8,11 +8,11 @@ const EducationSection: React.FC = () => {
   const { t, language } = useLanguage();
 
   return (
-    <section id="education" className="scroll-mt-20 md:scroll-mt-24 py-20 md:py-28 relative">
+    <section id="education" className="scroll-mt-20 md:scroll-mt-24 py-20 md:py-24 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16">
+        <div className="max-w-2xl mb-10">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-mono font-semibold bg-primary-500/10 dark:bg-cyan-500/10 text-primary-600 dark:text-cyan-400 mb-3">
             <span>ACADEMIC FOUNDATIONS</span>
           </div>
@@ -25,7 +25,7 @@ const EducationSection: React.FC = () => {
         </div>
 
         {/* Education & Scholarships Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
           {educationList.map((edu, idx) => (
             <motion.div
               key={edu.id}
@@ -64,7 +64,7 @@ const EducationSection: React.FC = () => {
         </div>
 
         {/* Certifications Subsection */}
-        <div className="mb-16">
+        <div className="mb-10">
           <div className="flex items-center gap-2 mb-8">
             <Award className="text-cyan-400" size={24} />
             <h3 className="text-2xl font-bold text-slate-900 dark:text-white">

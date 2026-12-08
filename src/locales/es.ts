@@ -6,9 +6,9 @@ export const es: Translations = {
     metrics: 'Métricas',
     about: 'Sobre Mí',
     projects: 'Proyectos',
-    experience: 'Experiencia & Liderazgo',
+    experience: 'Experiencia',
     skills: 'Habilidades',
-    education: 'Educación & Certificaciones',
+    education: 'Educación',
     contact: 'Contacto',
     portfolio: 'Jesús Gil'
   },
@@ -26,13 +26,13 @@ export const es: Translations = {
     aboutTitle: 'Sobre Mí',
     aboutSubtitle: 'Ingeniería desde primeros principios, sistemas de alto rendimiento y arquitectura limpia',
     projectsTitle: 'Proyectos Destacados',
-    projectsSubtitle: 'Sistemas en producción, motores algorítmicos, dApps y agentes de IA',
+    projectsSubtitle: 'Sistemas en producción, plataformas backend, IA aplicada y motores algorítmicos',
     experienceTitle: 'Experiencia, Liderazgo & Logros',
     experienceSubtitle: 'Liderazgo en comunidades tech, competencias ICPC y victorias en hackathones',
     skillsTitle: 'Stack Tecnológico & Habilidades',
-    skillsSubtitle: 'Dominio por capas: desde el hardware y sistemas de bajo nivel hasta arquitecturas distribuidas e IA',
+    skillsSubtitle: 'Backend, datos y sistemas de IA: el stack con el que llevo cosas a producción',
     educationTitle: 'Educación Superior & Becas',
-    educationSubtitle: 'Formación académica rigurosa y becas de excelencia tecnológica',
+    educationSubtitle: 'Escolaridad culminada en diciembre 2026. Fase actual: tesis sobre SLMs y validación AST',
     certificationsTitle: 'Certificaciones Profesionales & Idiomas',
     languagesTitle: 'Idiomas',
     contactTitle: 'Contacto & Redes',
@@ -83,7 +83,7 @@ export const es: Translations = {
     }
   },
   footer: {
-    role: 'Software Engineer | Backend & Full-Stack | Low-Level Systems, Applied AI & Web3',
+    role: 'Software Engineer | Backend & Full-Stack | AI Systems',
     builtWith: 'Construido con React, TypeScript y Tailwind CSS. Desplegado en GitHub Pages.',
     allRightsReserved: 'Todos los derechos reservados.',
     backToTop: 'Volver arriba'
