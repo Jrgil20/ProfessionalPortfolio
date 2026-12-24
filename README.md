@@ -81,3 +81,8 @@ Consulta la documentación adicional en `docs/`:
 - [Proyectos](docs/proyectos.md)
 - [Enlaces](docs/enlaces.md)
 - [Preguntas Frecuentes (FAQ)](docs/faq.md)
+
+## Licencia
+
+Este proyecto está bajo la [Licencia MIT](LICENSE).
+
