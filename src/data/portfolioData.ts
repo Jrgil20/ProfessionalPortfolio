@@ -912,6 +912,136 @@ export const projectsData: Project[] = [
       "PL/pgSQL"
     ],
     repoUrl: "https://github.com/Jrgil20/SBD_G9"
+  },
+  {
+    id: "ia-ml-labs",
+    title: "IA & Aprendizaje Automático (Connect6 MCTS+DQN)",
+    headline: {
+      es: "Labs de ML/Deep Learning y Agente Connect6 con DQN",
+      en: "ML/Deep Learning Labs & Connect6 MCTS+DQN Agent"
+    },
+    description: {
+      es: "Colección de laboratorios y proyectos de IA (MLP, CNN, Seq2Seq) que culmina en un agente para Connect6 combinando MCTS y Deep Q-Network (1★ en GitHub).",
+      en: "Collection of AI labs and projects (MLP, CNN, Seq2Seq) featuring a Connect6 agent combining MCTS and Deep Q-Network (1★ on GitHub)."
+    },
+    highlights: [
+      {
+        es: "Aprendizaje por refuerzo: agente Connect6 con MCTS + DQN (dqn_model.keras), arena gRPC y paquete entregable en GitHub Releases.",
+        en: "Reinforcement learning: Connect6 agent with MCTS + DQN (dqn_model.keras), gRPC arena, and release bundle on GitHub Releases."
+      },
+      {
+        es: "Cobertura ML/DL: clasificación binaria/multietiqueta, regresión, MLP, redes convolucionales (CNN) y Seq2Seq traductor de fechas.",
+        en: "ML/DL coverage: binary/multi-label classification, regression, MLP, convolutional networks (CNN), and Seq2Seq date translator."
+      }
+    ],
+    categories: ["ai-agents", "systems-algorithms"],
+    stack: ["Python", "TensorFlow / Keras", "scikit-learn", "MCTS / DQN", "gRPC", "Jupyter"],
+    repoUrl: "https://github.com/Jrgil20/IA-AprendizajeAutomatico_Labs",
+    stars: 1
+  },
+  {
+    id: "design-patterns-quest",
+    title: "Design-Pattern & Pattern Quest",
+    headline: {
+      es: "23 Patrones GoF en TypeScript + Juego Interactivo",
+      en: "23 GoF Design Patterns in TypeScript + Interactive Game"
+    },
+    description: {
+      es: "Referencia de los 23 patrones de diseño GoF con diagramas UML y ejemplos en TypeScript, más Pattern Quest: un juego web estático con editor y corrector automático.",
+      en: "Reference covering all 23 GoF design patterns with UML diagrams and TypeScript examples, plus Pattern Quest: a static web game with an editor and auto-grader."
+    },
+    highlights: [
+      {
+        es: "Pattern Quest: 10 niveles (Creacionales, Estructurales y de Comportamiento) con editor CodeMirror, validación en sandbox y progreso en localStorage.",
+        en: "Pattern Quest: 10 levels (Creational, Structural, and Behavioral) with a CodeMirror editor, sandboxed validation, and localStorage progress."
+      },
+      {
+        es: "Cero build step: arquitectura modular en HTML/CSS/JS que permite añadir nuevos retos editando un único archivo.",
+        en: "Zero build step: modular HTML/CSS/JS architecture allowing new challenges by editing a single file."
+      }
+    ],
+    categories: ["backend-fullstack", "systems-algorithms"],
+    stack: ["TypeScript", "JavaScript", "Design Patterns (GoF)", "UML", "CodeMirror"],
+    repoUrl: "https://github.com/Jrgil20/Design-Pattern"
+  },
+  {
+    id: "x11-security-poc",
+    title: "Análisis de Seguridad en X11 (Linux / C)",
+    headline: {
+      es: "PoC Educativo sobre Vulnerabilidades de Aislamiento en X11",
+      en: "Educational PoC on X11 Isolation Vulnerabilities"
+    },
+    description: {
+      es: "Demostración educativa en C que evidencia por qué el protocolo gráfico legacy X11 permite captura global de teclado sin privilegios elevados, motivando la migración a Wayland (1★).",
+      en: "Educational C demonstration showing why the legacy X11 display protocol allows unprivileged global keyboard capture, motivating migration to Wayland (1★)."
+    },
+    highlights: [
+      {
+        es: "Investigación defensiva: captura de eventos y ventana activa con manejo seguro de señales en entornos controlados y uso estrictamente educativo.",
+        en: "Defensive research: event and active-window inspection with safe signal cleanup for controlled environments and strictly educational use."
+      },
+      {
+        es: "Concienciación: documentación clara de advertencia legal y vectores de ataque en servidores gráficos X11 frente a Wayland.",
+        en: "Security awareness: explicit legal notice and documentation of X11 display-server attack vectors vs Wayland."
+      }
+    ],
+    categories: ["cybersecurity", "systems-algorithms"],
+    stack: ["C", "Linux", "X11", "Security Research"],
+    repoUrl: "https://github.com/Jrgil20/KeyloggerEducativoParaLinuxX11",
+    stars: 1
+  },
+  {
+    id: "codementor",
+    title: "CodeMentor",
+    headline: {
+      es: "Plataforma Estática de Tutorías, Recursos y Talleres",
+      en: "Static Tutoring, Resources & Workshops Platform"
+    },
+    description: {
+      es: "Sitio estático (React 18, TypeScript, Tailwind, Vite) con catálogo buscable de recursos de programación, reseñas verificadas y talleres grupales gratuitos (1★ en GitHub).",
+      en: "Static site (React 18, TypeScript, Tailwind, Vite) featuring a searchable programming resource catalog, verified reviews, and free group workshops (1★ on GitHub)."
+    },
+    highlights: [
+      {
+        es: "Operación y calidad: CI + despliegue automático a GitHub Pages, licencia MIT y formularios conectados a Formspree.",
+        en: "Operations & quality: CI + automated GitHub Pages deployment, MIT license, and Formspree-backed contact forms."
+      },
+      {
+        es: "Archivo académico: tras cerrar la etapa de tutorías en diciembre 2026, permanece activo como catálogo de recursos y talleres de ICPC y Git.",
+        en: "Academic archive: after concluding 1:1 tutoring in December 2026, remains live for resources and free ICPC / Git group workshops."
+      }
+    ],
+    categories: ["backend-fullstack"],
+    stack: ["React 18", "TypeScript", "Vite", "Tailwind CSS", "GitHub Actions"],
+    liveUrl: "https://jrgmentor.netlify.app",
+    repoUrl: "https://github.com/Jrgil20/CodeMentor",
+    stars: 1
+  },
+  {
+    id: "reservehoy",
+    title: "ReserveHoy",
+    headline: {
+      es: "Sistema Web de Reservas Multi-Restaurante",
+      en: "Multi-Restaurant Online Reservation System"
+    },
+    description: {
+      es: "Aplicación web para explorar restaurantes, consultar menús/disponibilidad y gestionar reservas tanto para comensales como para restaurantes (2★ en GitHub).",
+      en: "Web application to browse restaurants, inspect menus/availability, and manage bookings for both diners and restaurant staff (2★ on GitHub)."
+    },
+    highlights: [
+      {
+        es: "Flujo de usuarios: catálogo de restaurantes, creación, historial, modificación y cancelación de reservas en línea.",
+        en: "User flow: restaurant catalog, booking creation, history, modification, and cancellation online."
+      },
+      {
+        es: "Panel de restaurantes: gestión de menús, horarios, capacidad de mesas y confirmación o rechazo de reservas.",
+        en: "Restaurant panel: menu, schedule, and table-capacity management plus booking approval/rejection."
+      }
+    ],
+    categories: ["backend-fullstack"],
+    stack: ["Node.js", "Express", "JavaScript", "Bootstrap", "HTML5/CSS3"],
+    repoUrl: "https://github.com/Jrgil20/ReserveHoy",
+    stars: 2
   }
 ];
 
