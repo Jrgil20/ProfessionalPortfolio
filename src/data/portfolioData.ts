@@ -33,7 +33,7 @@ export const profileData: ProfileData = {
     en: "I work where backend meets AI: event-driven backends (Node.js, FastAPI, Postgres with RLS, idempotent webhooks) and small models that run offline with symbolic verification. I won 1st place in Venezuela at Platanus Hack 26 and ranked #11 of 48 teams in Execution at the Santiago finals. Backed by an algorithmic foundation (ICPC), enterprise experience (IBM Z/COBOL), and community leadership: three editions of GitHub Copilot Dev Days at UCAB."
   },
   photoUrl: "https://avatars.githubusercontent.com/u/131034722?v=4",
-  email: "fariasjr223@gmail.com",
+  email: "fariasjesusRodolfo@gmail.com",
   cvUrl: "https://docs.google.com/document/d/1VOtDRbTGxaQUJtbw2aaPBhi8RrvP40BUqQlf_g_mJDk/edit?usp=sharing",
   socialLinks: [
     {
