@@ -25,7 +25,7 @@ export const profileData: Profile = {
   location: "Caracas, Venezuela",
   email: centralProfile.email,
   socialLinks: {
-    linkedin: "https://www.linkedin.com/in/jesusgil-engineer",
+    linkedin: "https://www.linkedin.com/in/jesus-r-gil",
     github: "https://github.com/Jrgil20",
     telegram: "https://t.me/Jr_Gil"
   }
