@@ -58,7 +58,7 @@ export const profileData: ProfileData = {
       name: "Codeforces",
       url: "https://codeforces.com/profile/Jrg20",
       icon: "Terminal",
-      handle: "Jrgil20"
+      handle: "Jrg20"
     },
     {
       name: "Credly",
