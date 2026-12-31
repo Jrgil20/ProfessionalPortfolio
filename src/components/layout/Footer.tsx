@@ -46,7 +46,7 @@ const Footer: React.FC = () => {
               <Github size={18} />
             </a>
             <a
-              href="https://www.linkedin.com/in/jesusgil-engineer"
+              href="https://www.linkedin.com/in/jesus-r-gil"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors"
@@ -55,7 +55,7 @@ const Footer: React.FC = () => {
               <Linkedin size={18} />
             </a>
             <a
-              href="https://codeforces.com/profile/Jrgil20"
+              href="https://codeforces.com/profile/Jrg20"
               target="_blank"
               rel="noopener noreferrer"
               className="p-2 rounded-lg bg-slate-100 hover:bg-slate-200 dark:bg-slate-900 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 transition-colors"

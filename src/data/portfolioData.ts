@@ -50,13 +50,13 @@ export const profileData: ProfileData = {
     },
     {
       name: "LinkedIn",
-      url: "https://www.linkedin.com/in/jesusgil-engineer",
+      url: "https://www.linkedin.com/in/jesus-r-gil",
       icon: "Linkedin",
-      handle: "jesusgil-engineer"
+      handle: "jesus-r-gil"
     },
     {
       name: "Codeforces",
-      url: "https://codeforces.com/profile/Jrgil20",
+      url: "https://codeforces.com/profile/Jrg20",
       icon: "Terminal",
       handle: "Jrgil20"
     },
